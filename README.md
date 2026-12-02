@@ -3,6 +3,8 @@
 Infinity Castle repeats a 125-block pattern in two directions. The Amber Void generator uses integer geometry to lay out the glass pyramids, then restores the original materials, lighting, and platforms from a compact set of templates. The default **8 × 8** grid reproduces the reference map block for block.
 
 ![The Amber Void's glass pyramids, rendered from the original map](docs/piramides.jpg)
+![Aerial view using shaders](docs/scene.png)
+
 
 ## Generate a world
 
