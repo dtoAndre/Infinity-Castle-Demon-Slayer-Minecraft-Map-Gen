@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "amber-void-generator"
+version = "1.2.0"
+description = "Generate the Amber Void with square footprints and evenly sized modules"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<3", "nbtlib>=2.0.4,<3"]
+
+[project.scripts]
+ambervoid = "ambervoid.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ambervoid*"]
+
+[tool.setuptools.package-data]
+ambervoid = ["data/*.npz", "data/*.png"]
