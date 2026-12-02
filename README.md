@@ -108,7 +108,7 @@ These are details in the original layout. Explore in Spectator mode to move free
 ```bash
 python -m ambervoid inspect
 python -m ambervoid inspect "out/Square Amber Void"
-python -m ambervoid compare "Infinity_Castle_Amber_Void(2).zip" "out/Infinity Castle - Amber Void"
+python -m ambervoid compare "Infinity_Castle_Amber_Void" "out/Infinity Castle - Amber Void"
 python -m unittest discover -s tests
 ```
 
